@@ -118,6 +118,12 @@ install and make the release tarball easier to audit with `npm pack --dry-run`.
 
 configdiff reads local configuration files and prints key/value differences, so review output before pasting it into tickets, pull requests, or chat systems. Use --ignore-keys for expected environment-specific secrets, and treat parse errors or unsupported file shapes as prompts for manual review rather than proof that two environments are aligned.
 
+## Limitations
+
+- `configdiff` compares file content and key structure; it does not validate that values are correct for a live environment.
+- Secret-looking values should be redacted before sharing reports, especially when comparing real `.env` files.
+- Severity hints are deterministic review aids, not deployment policy decisions.
+
 ## License
 
 MIT
