@@ -13,6 +13,7 @@
   },
   "files": [
     "dist",
+    "!dist/test",
     "docs",
     "examples",
     "fixtures",
@@ -30,7 +31,7 @@
     "smoke": "node dist/cli.js fixtures/env-matching.dev.env fixtures/env-matching.prod-copy.env && echo 'smoke OK'",
     "lint": "tsc --noEmit",
     "check": "npm run lint && npm test",
-    "package:smoke": "npm run build && npm pack --dry-run",
+    "package:smoke": "npm run build && node scripts/package-smoke.mjs",
     "release:check": "npm run build && npm run check && npm run smoke && npm run package:smoke"
   },
   "keywords": [
