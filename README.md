@@ -73,6 +73,15 @@ and JSON Patch-style artifacts to a temporary directory, and verifies that drift
 is reported with the expected non-zero exit code. A short recording outline is
 available in [docs/promo/config-drift-demo.md](docs/promo/config-drift-demo.md).
 
+For a release-review version that writes Markdown, JSON, JSON Patch-style, and
+summary artifacts from the committed env fixtures, run:
+
+```sh
+bash demo/run-release-env-check.sh
+```
+
+See [docs/tutorials/release-env-drift-check.md](docs/tutorials/release-env-drift-check.md).
+
 ## Supported Formats
 
 - `.env`: `KEY=VALUE` lines, `export` prefixes, quoted values, and comments.
